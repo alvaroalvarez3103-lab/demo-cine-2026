@@ -1,27 +1,28 @@
 1:"$Sreact.fragment"
-2:"/demo-cine-2026/_next/static/chunks/0j1htuob1q9y-.js"
-3:"/demo-cine-2026/_next/static/chunks/1v6kxxlffsufh.js"
+2:"/demo-cine-2026/_next/static/chunks/3ppz095w8cst1.js"
+3:"/demo-cine-2026/_next/static/chunks/43slnly_993vp.js"
 4:I[31802,["$2","$3"],"Marco"]
 5:I[39756,["$2","$3"],"default"]
 6:I[37457,["$2","$3"],"default"]
 7:I[22016,["$2","$3"],""]
-9:"/demo-cine-2026/_next/static/chunks/1-ai36ra1p2ov.js"
-a:"/demo-cine-2026/_next/static/chunks/2tdvpgiu-i6bn.js"
-b:"/demo-cine-2026/_next/static/chunks/0h-fow9x3ym_d.js"
-c:"/demo-cine-2026/_next/static/chunks/16iyc62a3swbl.js"
-d:I[34306,["$2","$3","$9","$a","$b","$c"],"Inicio"]
-e:I[97367,["$2","$3"],"OutletBoundary"]
-f:"$Sreact.suspense"
-11:"ViewportBoundary"
-12:I[97367,["$2","$3"],"$11"]
-14:"MetadataBoundary"
-15:I[97367,["$2","$3"],"$14"]
-17:I[68027,["$2","$3"],"default",1]
-:HL["/demo-cine-2026/_next/static/chunks/1-3_q976-_6d9.css","style"]
+9:"/demo-cine-2026/_next/static/chunks/3jchxuz7aeb5v.js"
+a:"/demo-cine-2026/_next/static/chunks/08b87_j_n5coy.js"
+b:"/demo-cine-2026/_next/static/chunks/1efxsedjqd8_2.js"
+c:"/demo-cine-2026/_next/static/chunks/3evm_3vuih_yu.js"
+d:"/demo-cine-2026/_next/static/chunks/1dztgisdjb2-w.js"
+e:I[34306,["$2","$3","$9","$a","$b","$c","$d"],"Inicio"]
+f:I[97367,["$2","$3"],"OutletBoundary"]
+10:"$Sreact.suspense"
+12:"ViewportBoundary"
+13:I[97367,["$2","$3"],"$12"]
+15:"MetadataBoundary"
+16:I[97367,["$2","$3"],"$15"]
+18:I[68027,["$2","$3"],"default",1]
+:HL["/demo-cine-2026/_next/static/chunks/2buk4sic3phcn.css","style"]
 :HC["/",""]
-8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Ld",null,{}],[["$","script","script-0",{"src":"/demo-cine-2026/_next/static/chunks/1-ai36ra1p2ov.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/demo-cine-2026/_next/static/chunks/2tdvpgiu-i6bn.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/demo-cine-2026/_next/static/chunks/0h-fow9x3ym_d.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/demo-cine-2026/_next/static/chunks/16iyc62a3swbl.js","async":true,"nonce":"$undefined"}]],["$","$Le",null,{"children":["$","$f",null,{"name":"Next.MetadataOutlet","children":"$@10"}]}]]}],"p":false,"v":null}}]]
-0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/demo-cine-2026/_next/static/chunks/1-3_q976-_6d9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/demo-cine-2026/_next/static/chunks/0j1htuob1q9y-.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/demo-cine-2026/_next/static/chunks/1v6kxxlffsufh.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"es","children":["$","body",null,{"children":[["$","a",null,{"className":"salta","href":"#contenido","children":"Ir al contenido"}],["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"contenido","className":"capa grid min-h-svh place-content-center gap-5 px-5","children":[["$","h1",null,{"className":"marca text-4xl","children":"Esta página no existe"}],["$","p",null,{"className":"text-suave","children":"Puede que la película ya no esté en cartelera."}],["$","$L7",null,{"className":"boton justify-self-start","href":"/#cartelera","children":"Ver cartelera"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]]}],"p":false,"v":null},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L12",null,{"children":"$L13"}],["$","$L15",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$f",null,{"name":"Next.Metadata","children":"$L16"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$17",[["$","link","0",{"rel":"stylesheet","href":"/demo-cine-2026/_next/static/chunks/1-3_q976-_6d9.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"9sUo-VuBodVRzhxvDhP-7"}
-13:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#08090c"}]]
-18:I[27201,["$2","$3"],"IconMark"]
-10:null
-16:[["$","title","0",{"children":"Penumbra, cine con vista previa de tu butaca"}],["$","meta","1",{"name":"description","content":"Muestra de una web de cine: cartelera, elección de butaca en 3D y compra de entradas en modo demostración."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/demo-cine-2026/icon.svg?icon.3qpdv7a2uccwe.svg","sizes":"any","type":"image/svg+xml"}],["$","$L18","4",{}]]
+8:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":[["$","$Le",null,{}],[["$","script","script-0",{"src":"/demo-cine-2026/_next/static/chunks/3jchxuz7aeb5v.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/demo-cine-2026/_next/static/chunks/08b87_j_n5coy.js","async":true,"nonce":"$undefined"}],["$","script","script-2",{"src":"/demo-cine-2026/_next/static/chunks/1efxsedjqd8_2.js","async":true,"nonce":"$undefined"}],["$","script","script-3",{"src":"/demo-cine-2026/_next/static/chunks/3evm_3vuih_yu.js","async":true,"nonce":"$undefined"}],["$","script","script-4",{"src":"/demo-cine-2026/_next/static/chunks/1dztgisdjb2-w.js","async":true,"nonce":"$undefined"}]],["$","$Lf",null,{"children":["$","$10",null,{"name":"Next.MetadataOutlet","children":"$@11"}]}]]}],"p":false,"v":null}}]]
+0:{"P":null,"c":["",""],"q":"","i":false,"t":{"t":{"s":"","h":528,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/demo-cine-2026/_next/static/chunks/2buk4sic3phcn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/demo-cine-2026/_next/static/chunks/3ppz095w8cst1.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/demo-cine-2026/_next/static/chunks/43slnly_993vp.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"es","children":["$","body",null,{"children":[["$","a",null,{"className":"salta","href":"#contenido","children":"Ir al contenido"}],["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"contenido","className":"capa grid min-h-svh place-content-center gap-5 px-5","children":[["$","h1",null,{"className":"marca text-4xl","children":"Esta página no existe"}],["$","p",null,{"className":"text-suave","children":"Puede que la película ya no esté en cartelera."}],["$","$L7",null,{"className":"boton justify-self-start","href":"/#cartelera","children":"Ver cartelera"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]]}],"p":false,"v":null},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L13",null,{"children":"$L14"}],["$","$L16",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$10",null,{"name":"Next.Metadata","children":"$L17"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$18",[["$","link","0",{"rel":"stylesheet","href":"/demo-cine-2026/_next/static/chunks/2buk4sic3phcn.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"NL-WmUtisnNBpBerPS0tr"}
+14:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#08090c"}]]
+19:I[27201,["$2","$3"],"IconMark"]
+11:null
+17:[["$","title","0",{"children":"Penumbra, cine con vista previa de tu butaca"}],["$","meta","1",{"name":"description","content":"Muestra de una web de cine: cartelera, elección de butaca en 3D y compra de entradas en modo demostración."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/demo-cine-2026/icon.svg?icon.3qpdv7a2uccwe.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","4",{}]]

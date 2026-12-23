@@ -1,12 +1,12 @@
 1:"$Sreact.fragment"
-2:"/demo-cine-2026/_next/static/chunks/0j1htuob1q9y-.js"
-3:"/demo-cine-2026/_next/static/chunks/1v6kxxlffsufh.js"
+2:"/demo-cine-2026/_next/static/chunks/3ppz095w8cst1.js"
+3:"/demo-cine-2026/_next/static/chunks/43slnly_993vp.js"
 4:I[31802,["$2","$3"],"Marco"]
 5:I[39756,["$2","$3"],"default"]
 6:I[37457,["$2","$3"],"default"]
 7:I[22016,["$2","$3"],""]
-10:"/demo-cine-2026/_next/static/chunks/26ns2ulku1sa0.js"
-11:"/demo-cine-2026/_next/static/chunks/2tdvpgiu-i6bn.js"
+10:"/demo-cine-2026/_next/static/chunks/2033vnbjtdcbn.js"
+11:"/demo-cine-2026/_next/static/chunks/1efxsedjqd8_2.js"
 12:I[33235,["$2","$3","$10","$11"],"Ficha"]
 13:I[97367,["$2","$3"],"OutletBoundary"]
 14:"$Sreact.suspense"
@@ -15,14 +15,14 @@
 19:"MetadataBoundary"
 1a:I[97367,["$2","$3"],"$19"]
 1b:I[27201,["$2","$3"],"IconMark"]
-:HL["/demo-cine-2026/_next/static/chunks/1-3_q976-_6d9.css","style"]
+:HL["/demo-cine-2026/_next/static/chunks/2buk4sic3phcn.css","style"]
 9:X
 c:X
 c:C
-f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"id":"papel"}],[["$","script","script-0",{"src":"/demo-cine-2026/_next/static/chunks/26ns2ulku1sa0.js","async":true}],["$","script","script-1",{"src":"/demo-cine-2026/_next/static/chunks/2tdvpgiu-i6bn.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$9"}}]]
+f:[["children",{"s":"__PAGE__","h":160,"d":{"r":["$","$1","c",{"children":[["$","$L12",null,{"id":"papel"}],[["$","script","script-0",{"src":"/demo-cine-2026/_next/static/chunks/2033vnbjtdcbn.js","async":true}],["$","script","script-1",{"src":"/demo-cine-2026/_next/static/chunks/1efxsedjqd8_2.js","async":true}]],["$","$L13",null,{"children":["$","$14",null,{"name":"Next.MetadataOutlet","children":"$@15"}]}]]}],"p":"$@16","v":null,"s":"$9"}}]]
 d:[["children",{"s":{"n":"id","t":"d","k":"papel","s":[]},"h":131168,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@e","v":"$c","s":"$9"},"c":"$Qf"}]]
 a:[["children",{"s":"pelicula","h":262240,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}]}]]}],"p":"$@b","v":"$c","s":"$9"},"c":"$Qd"}]]
-0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/demo-cine-2026/_next/static/chunks/1-3_q976-_6d9.css","precedence":"next"}],["$","script","script-0",{"src":"/demo-cine-2026/_next/static/chunks/0j1htuob1q9y-.js","async":true}],["$","script","script-1",{"src":"/demo-cine-2026/_next/static/chunks/1v6kxxlffsufh.js","async":true}]],["$","html",null,{"lang":"es","children":["$","body",null,{"children":[["$","a",null,{"className":"salta","href":"#contenido","children":"Ir al contenido"}],["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","main",null,{"id":"contenido","className":"capa grid min-h-svh place-content-center gap-5 px-5","children":[["$","h1",null,{"className":"marca text-4xl","children":"Esta página no existe"}],["$","p",null,{"className":"text-suave","children":"Puede que la película ya no esté en cartelera."}],["$","$L7",null,{"className":"boton justify-self-start","href":"/#cartelera","children":"Ver cartelera"}]]}],[]]}]}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#08090c"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Capitán Papel | Penumbra"}],["$","meta","1",{"name":"description","content":"Un barco doblado con la hoja de un cuaderno baja solo por el río para encontrar a la niña que lo dibujó. Todo va bien hasta que llueve."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/demo-cine-2026/icon.svg?icon.3qpdv7a2uccwe.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"u":"$@1d","b":"9sUo-VuBodVRzhxvDhP-7"}
+0:{"t":{"t":{"s":"","h":262224,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/demo-cine-2026/_next/static/chunks/2buk4sic3phcn.css","precedence":"next"}],["$","script","script-0",{"src":"/demo-cine-2026/_next/static/chunks/3ppz095w8cst1.js","async":true}],["$","script","script-1",{"src":"/demo-cine-2026/_next/static/chunks/43slnly_993vp.js","async":true}]],["$","html",null,{"lang":"es","children":["$","body",null,{"children":[["$","a",null,{"className":"salta","href":"#contenido","children":"Ir al contenido"}],["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","template":["$","$L6",null,{}],"notFound":[["$","main",null,{"id":"contenido","className":"capa grid min-h-svh place-content-center gap-5 px-5","children":[["$","h1",null,{"className":"marca text-4xl","children":"Esta página no existe"}],["$","p",null,{"className":"text-suave","children":"Puede que la película ya no esté en cartelera."}],["$","$L7",null,{"className":"boton justify-self-start","href":"/#cartelera","children":"Ver cartelera"}]]}],[]]}]}]]}]}]]}],"p":"$@8","v":null,"s":"$9"},"c":"$Qa"},"h":{"r":["$","$1","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#08090c"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$14",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"Capitán Papel | Penumbra"}],["$","meta","1",{"name":"description","content":"Un barco doblado con la hoja de un cuaderno baja solo por el río para encontrar a la niña que lo dibujó. Todo va bien hasta que llueve."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/demo-cine-2026/icon.svg?icon.3qpdv7a2uccwe.svg","sizes":"any","type":"image/svg+xml"}],["$","$L1b","4",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$9"}},"u":"$@1d","b":"NL-WmUtisnNBpBerPS0tr"}
 15:null
 9:300
 1d:true
