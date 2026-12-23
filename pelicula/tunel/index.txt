@@ -1,0 +1,29 @@
+1:"$Sreact.fragment"
+2:"/demo-cine-2026/_next/static/chunks/0pnzgdsc_tmhw.js"
+3:"/demo-cine-2026/_next/static/chunks/1q1eznzsnve4n.js"
+4:I[31802,["$2","$3"],"Marco"]
+5:I[39756,["$2","$3"],"default"]
+6:I[37457,["$2","$3"],"default"]
+7:I[22016,["$2","$3"],""]
+d:I[97367,["$2","$3"],"OutletBoundary"]
+e:"$Sreact.suspense"
+10:"ViewportBoundary"
+11:I[97367,["$2","$3"],"$10"]
+13:"MetadataBoundary"
+14:I[97367,["$2","$3"],"$13"]
+16:I[68027,["$2","$3"],"default",1]
+:HL["/demo-cine-2026/_next/static/chunks/07ogp36c50tje.css","style"]
+:HC["/",""]
+9:X
+b:[["children",{"s":"__PAGE__","h":512,"d":{"r":["$","$1","c",{"children":["$Lc",[["$","script","script-0",{"src":"/demo-cine-2026/_next/static/chunks/0apai3ca4gade.js","async":true,"nonce":"$undefined"}]],["$","$Ld",null,{"children":["$","$e",null,{"name":"Next.MetadataOutlet","children":"$@f"}]}]]}],"p":false,"v":null}}]]
+a:[["children",{"s":{"n":"id","t":"d","k":"tunel","s":[]},"h":131584,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qb"}]]
+8:[["children",{"s":"pelicula","h":262656,"d":{"r":["$","$1","c",{"children":[null,["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":"$undefined","forbidden":"$undefined","unauthorized":"$undefined"}]]}],"p":false,"v":"$9"},"c":"$Qa"}]]
+0:{"P":null,"c":["","pelicula","tunel",""],"q":"","i":false,"t":{"t":{"s":"","h":262672,"d":{"r":["$","$1","c",{"children":[[["$","link","0",{"rel":"stylesheet","href":"/demo-cine-2026/_next/static/chunks/07ogp36c50tje.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}],["$","script","script-0",{"src":"/demo-cine-2026/_next/static/chunks/0pnzgdsc_tmhw.js","async":true,"nonce":"$undefined"}],["$","script","script-1",{"src":"/demo-cine-2026/_next/static/chunks/1q1eznzsnve4n.js","async":true,"nonce":"$undefined"}]],["$","html",null,{"lang":"es","children":["$","body",null,{"children":[["$","a",null,{"className":"salta","href":"#contenido","children":"Ir al contenido"}],["$","$L4",null,{"children":["$","$L5",null,{"parallelRouterKey":"children","error":"$undefined","errorStyles":"$undefined","errorScripts":"$undefined","template":["$","$L6",null,{}],"templateStyles":"$undefined","templateScripts":"$undefined","notFound":[["$","main",null,{"id":"contenido","className":"capa grid min-h-svh place-content-center gap-5 px-5","children":[["$","h1",null,{"className":"marca text-4xl","children":"Esta página no existe"}],["$","p",null,{"className":"text-suave","children":"Puede que la película ya no esté en cartelera."}],["$","$L7",null,{"className":"boton justify-self-start","href":"/#cartelera","children":"Ver cartelera"}]]}],[]],"forbidden":"$undefined","unauthorized":"$undefined"}]}]]}]}]]}],"p":false,"v":null},"c":"$Q8"},"h":{"r":["$","$1","h",{"children":[null,["$","$L11",null,{"children":"$L12"}],["$","$L14",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$e",null,{"name":"Next.Metadata","children":"$L15"}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":false,"v":null}},"m":"$undefined","G":["$16",[["$","link","0",{"rel":"stylesheet","href":"/demo-cine-2026/_next/static/chunks/07ogp36c50tje.css","precedence":"next","crossOrigin":"$undefined","nonce":"$undefined"}]]],"S":true,"r":"$undefined","s":"$undefined","a":"$undefined","p":"$undefined","d":"$undefined","b":"8ffy0eFvcqiGarM1ZZv8y"}
+17:"/demo-cine-2026/_next/static/chunks/0apai3ca4gade.js"
+18:I[33235,["$2","$3","$17"],"Ficha"]
+9:C
+c:["$","$L18",null,{"id":"tunel"}]
+12:[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1, viewport-fit=cover"}],["$","meta","2",{"name":"theme-color","content":"#08090c"}]]
+19:I[27201,["$2","$3"],"IconMark"]
+f:null
+15:[["$","title","0",{"children":"Túnel 19 | Penumbra"}],["$","meta","1",{"name":"description","content":"La última noche antes de cerrar la línea, un vigilante recorre a pie un túnel que no sale en los planos. Cada lámpara que deja atrás se apaga."}],["$","meta","2",{"name":"robots","content":"noindex, nofollow"}],["$","link","3",{"rel":"icon","href":"/demo-cine-2026/icon.svg?icon.3qpdv7a2uccwe.svg","sizes":"any","type":"image/svg+xml"}],["$","$L19","4",{}]]

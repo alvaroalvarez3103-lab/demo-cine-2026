@@ -1,0 +1,1 @@
+(globalThis.TURBOPACK||(globalThis.TURBOPACK=[])).push(["object"==typeof document?document.currentScript:void 0,7924,a=>{"use strict";a.s(["V",0,8,"e",0,function(){let a=sessionStorage.getItem("penumbra:yo");return a||(a=crypto.randomUUID(),sessionStorage.setItem("penumbra:yo",a)),a}])}]);

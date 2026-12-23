@@ -1,0 +1,5 @@
+:HL["/demo-cine-2026/_next/static/chunks/07ogp36c50tje.css","style"]
+:HC["/",""]
+2:[["children",{"s":"__PAGE__","h":160}]]
+1:[["children",{"s":"compra","h":96,"c":"$Q2"}]]
+0:{"b":"8ffy0eFvcqiGarM1ZZv8y","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
