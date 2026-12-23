@@ -1,5 +1,5 @@
-:HL["/demo-cine-2026/_next/static/chunks/1jrmva41a-sm6.css","style"]
+:HL["/demo-cine-2026/_next/static/chunks/1-3_q976-_6d9.css","style"]
 :HC["/",""]
 2:[["children",{"s":"__PAGE__","h":160}]]
 1:[["children",{"s":"entrada","h":96,"c":"$Q2"}]]
-0:{"b":"FtStAa1CA5ctfmfCcf3FG","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
+0:{"b":"9sUo-VuBodVRzhxvDhP-7","t":{"t":{"s":"","h":80,"c":"$Q1"}}}
